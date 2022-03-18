@@ -1,4 +1,4 @@
 Welcome to the tennisApp wiki!
 
 
-![Test](tennisApp/readmeimages/tennisAppUseCase.svg)
+![Test](readmeimages/tennisAppUseCase.svg)
